@@ -1,0 +1,162 @@
+# Makefile.mingw for vulkantest project - MinGW cross-compilation on WSL2
+# Usage: make -f Makefile.mingw [CONFIG=Debug|Release] [NO_RUN=1]
+
+PROJECT_NAME := vulkantest
+CONFIG ?= Release
+
+# MinGW cross-compiler
+CXX := x86_64-w64-mingw32-g++-win32
+CC := x86_64-w64-mingw32-gcc-win32
+WINDRES := x86_64-w64-mingw32-windres
+
+CXXSTD := -std=c++20
+CXXFLAGS := -g -Wall -Wno-unknown-pragmas -Wno-unused-variable
+# Static link C++ runtime to avoid DLL dependency issues
+LDFLAGS := -static-libgcc -static-libstdc++
+
+# Configuration-specific flags
+ifeq ($(CONFIG),Debug)
+    CXXFLAGS += -O0 -DDEBUG
+else
+    CXXFLAGS += -O3 -DNDEBUG
+endif
+
+# Windows-specific definitions
+CXXFLAGS += -DWIN32 -D_WIN32 -DWINDOWS -D_WINDOWS
+CXXFLAGS += -DUNICODE -D_UNICODE
+CXXFLAGS += -DVK_USE_PLATFORM_WIN32_KHR
+CXXFLAGS += -DSDL_MAIN_HANDLED
+# Asset directory path (relative to exe location: unix/mingw-Release/ -> ../../assets/)
+CXXFLAGS += -DVKE_ASSET_DIR='"../../assets/"'
+
+# Vulkan SDK paths (Windows SDK accessed from WSL2)
+# Users should set VULKAN_SDK_WIN to point to their Windows Vulkan SDK
+# e.g., /mnt/c/VulkanSDK/1.4.321.1
+VULKAN_SDK_WIN ?= /mnt/c/VulkanSDK/1.4.321.1
+
+# SDL3 paths (Windows build accessed from WSL2)
+# Users should set SDL3_WIN to point to their Windows SDL3 build
+SDL3_WIN ?= /mnt/c/build/SDL3
+
+# Include directories
+INCLUDES := -I$(VULKAN_SDK_WIN)/Include \
+            -I$(VULKAN_SDK_WIN)/Include/SPIRV-Reflect \
+            -I$(VULKAN_SDK_WIN)/Source/SPIRV-Reflect \
+            -I$(SDL3_WIN)/include \
+            -I../thirdparty/tinyobjloader \
+            -I../thirdparty/stb \
+            -I../thirdparty/imgui \
+            -I..
+
+# Library paths
+LIBPATHS := -L$(VULKAN_SDK_WIN)/Lib \
+            -L$(SDL3_WIN)/VisualC/x64/$(CONFIG)
+
+# Libraries
+LIBS := -lvulkan-1 -lshaderc_shared -lSDL3
+
+# Windows system libraries (for MinGW)
+SYSLIBS := -luser32 -lgdi32 -lkernel32 -lshell32 -lole32 -loleaut32 -luuid
+
+# Source and target directories
+SRCDIR := ../vkecpp
+TARGETDIR := ./mingw-$(CONFIG)
+TARGET := $(TARGETDIR)/$(PROJECT_NAME).exe
+OBJDIR := $(TARGETDIR)/obj
+
+SRCS := $(wildcard $(SRCDIR)/*.cpp)
+OBJS := $(patsubst $(SRCDIR)/%.cpp,$(OBJDIR)/%.o,$(SRCS))
+DEPS := $(OBJS:.o=.d)
+
+# Default target
+.PHONY: all build run clean debug release
+
+all: build
+
+build: $(TARGET)
+
+-include $(DEPS)
+
+$(TARGET): $(OBJS) | $(TARGETDIR)
+	$(CXX) $(CXXSTD) $(CXXFLAGS) \
+		$(OBJS) \
+		-o $(TARGET) \
+		$(LIBPATHS) \
+		$(LIBS) \
+		$(SYSLIBS) \
+		$(LDFLAGS)
+	@echo "Build complete: $(TARGET)"
+
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXSTD) $(CXXFLAGS) \
+		$(INCLUDES) \
+		-MMD -MP \
+		-c $< -o $@
+
+$(TARGETDIR):
+	mkdir -p $(TARGETDIR)
+
+$(OBJDIR):
+	mkdir -p $(OBJDIR)
+
+# Copy required DLLs to target directory
+copy-dlls: $(TARGET)
+	@echo "Copying DLLs..."
+	cp -f $(SDL3_WIN)/VisualC/x64/$(CONFIG)/SDL3.dll $(TARGETDIR)/ 2>/dev/null || true
+	cp -f $(VULKAN_SDK_WIN)/Bin/shaderc_shared.dll $(TARGETDIR)/ 2>/dev/null || true
+	@echo "DLLs copied."
+
+run: $(TARGET) copy-dlls
+ifndef NO_RUN
+	@echo "Running $(TARGET) via Windows..."
+	cd $(TARGETDIR) && cmd.exe /C "$(PROJECT_NAME).exe $(ARGS)"
+endif
+
+clean:
+	rm -rf ./mingw-Debug ./mingw-Release
+
+debug:
+	$(MAKE) -f Makefile.mingw CONFIG=Debug
+
+release:
+	$(MAKE) -f Makefile.mingw CONFIG=Release
+
+# Help target
+help:
+	@echo "MinGW Cross-Compilation Makefile for vulkantest"
+	@echo ""
+	@echo "Available targets:"
+	@echo "  all/build   - Build the project (default: Release)"
+	@echo "  run         - Build, copy DLLs, and run the project"
+	@echo "  copy-dlls   - Copy required DLLs to output directory"
+	@echo "  debug       - Build debug version"
+	@echo "  release     - Build release version"
+	@echo "  clean       - Remove build directories"
+	@echo ""
+	@echo "Variables:"
+	@echo "  CONFIG=Debug|Release     - Build configuration (default: Release)"
+	@echo "  NO_RUN=1                 - Skip running after build"
+	@echo "  VULKAN_SDK_WIN=<path>    - Windows Vulkan SDK path (default: /mnt/c/VulkanSDK/1.4.313.0)"
+	@echo "  SDL3_WIN=<path>          - Windows SDL3 path (default: /mnt/c/build/SDL3)"
+	@echo "  ARGS='...'               - Arguments to pass to executable"
+	@echo ""
+	@echo "Examples:"
+	@echo "  make -f Makefile.mingw"
+	@echo "  make -f Makefile.mingw debug"
+	@echo "  make -f Makefile.mingw run ARGS='vulkan_phy=NVIDIA'"
+	@echo "  make -f Makefile.mingw CONFIG=Debug NO_RUN=1"
+
+# Print configuration (for debugging)
+print-config:
+	@echo "Project: $(PROJECT_NAME)"
+	@echo "Config: $(CONFIG)"
+	@echo "CXX: $(CXX)"
+	@echo "CXXFLAGS: $(CXXFLAGS)"
+	@echo "INCLUDES: $(INCLUDES)"
+	@echo "LIBPATHS: $(LIBPATHS)"
+	@echo "LIBS: $(LIBS)"
+	@echo "Target: $(TARGET)"
+	@echo "VULKAN_SDK_WIN: $(VULKAN_SDK_WIN)"
+	@echo "SDL3_WIN: $(SDL3_WIN)"
+
+.PHONY: help print-config copy-dlls

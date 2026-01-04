@@ -1,0 +1,2 @@
+public namespace test_vkepx "use-unsafe";
+import vkepx::vke; 

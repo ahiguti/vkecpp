@@ -1,0 +1,10 @@
+public namespace vkepx::sdl "export-unsafe";
+public import core::common -;
+public import core::container::raw -;
+public import core::pointer::raw -;
+public import core::meta m;
+public import core::meta::vararg va;
+public import vkepx::base -;
+public pure function extern "::SDL_Vulkan_DestroySurface" void SDL_Vulkan_DestroySurface(VkInstance instance_0, VkSurfaceKHR surface_1, crptr{VkAllocationCallbacks} allocator_2);
+public pure function extern "::SDL_Vulkan_LoadLibrary" bool SDL_Vulkan_LoadLibrary(crptr{char} path_0);
+public pure function extern "::SDL_Vulkan_UnloadLibrary" void SDL_Vulkan_UnloadLibrary();

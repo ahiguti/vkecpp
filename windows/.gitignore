@@ -1,0 +1,9 @@
+gen
+x64
+x86
+*.VC.db
+*.VC.VC.opendb
+.vs
+Release
+Debug
+*.vcxproj.*

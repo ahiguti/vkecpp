@@ -1,0 +1,779 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CE2C45712E3ECE9D00C31F1E /* ico_sphere.mtl in Resources */ = {isa = PBXBuildFile; fileRef = CE2C456F2E3ECE9D00C31F1E /* ico_sphere.mtl */; };
+		CE2C45722E3ECE9D00C31F1E /* ico_sphere.obj in Resources */ = {isa = PBXBuildFile; fileRef = CE2C45702E3ECE9D00C31F1E /* ico_sphere.obj */; };
+		CE3512092EED981200955D07 /* vke_allocator.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511E42EED981200955D07 /* vke_allocator.cpp */; };
+		CE35120A2EED981200955D07 /* vke_resource.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511FB2EED981200955D07 /* vke_resource.cpp */; };
+		CE35120B2EED981200955D07 /* vke_rendering_info.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511FA2EED981200955D07 /* vke_rendering_info.cpp */; };
+		CE35120C2EED981200955D07 /* vke_pipeline_graphics.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F12EED981200955D07 /* vke_pipeline_graphics.cpp */; };
+		CE35120D2EED981200955D07 /* vke_query_pool.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F22EED981200955D07 /* vke_query_pool.cpp */; };
+		CE35120E2EED981200955D07 /* vke_renderer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F62EED981200955D07 /* vke_renderer.cpp */; };
+		CE35120F2EED981200955D07 /* vke_renderer_graphics.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F92EED981200955D07 /* vke_renderer_graphics.cpp */; };
+		CE3512102EED981200955D07 /* vke_semaphore.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512052EED981200955D07 /* vke_semaphore.cpp */; };
+		CE3512112EED981200955D07 /* vke_renderer_dear_imgui.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F82EED981200955D07 /* vke_renderer_dear_imgui.cpp */; };
+		CE3512122EED981200955D07 /* vke_base.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511E52EED981200955D07 /* vke_base.cpp */; };
+		CE3512132EED981200955D07 /* vke_image.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511EB2EED981200955D07 /* vke_image.cpp */; };
+		CE3512142EED981200955D07 /* vke_sdl_base.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512022EED981200955D07 /* vke_sdl_base.cpp */; };
+		CE3512152EED981200955D07 /* vke_sdl_event_loop.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512032EED981200955D07 /* vke_sdl_event_loop.cpp */; };
+		CE3512162EED981200955D07 /* vke_spirv_reflect.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512062EED981200955D07 /* vke_spirv_reflect.cpp */; };
+		CE3512172EED981200955D07 /* vke_stb_image.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512072EED981200955D07 /* vke_stb_image.cpp */; };
+		CE3512182EED981200955D07 /* vke_swapchain.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512082EED981200955D07 /* vke_swapchain.cpp */; };
+		CE3512192EED981200955D07 /* vke_render_pass.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F52EED981200955D07 /* vke_render_pass.cpp */; };
+		CE35121A2EED981200955D07 /* vke_pipeline.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511EF2EED981200955D07 /* vke_pipeline.cpp */; };
+		CE35121B2EED981200955D07 /* vke_command.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511E72EED981200955D07 /* vke_command.cpp */; };
+		CE35121C2EED981200955D07 /* vke_resource_offset.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512002EED981200955D07 /* vke_resource_offset.cpp */; };
+		CE35121D2EED981200955D07 /* vke_instance.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511ED2EED981200955D07 /* vke_instance.cpp */; };
+		CE35121E2EED981200955D07 /* vke_buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511E62EED981200955D07 /* vke_buffer.cpp */; };
+		CE35121F2EED981200955D07 /* vke_command_buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511E82EED981200955D07 /* vke_command_buffer.cpp */; };
+		CE3512202EED981200955D07 /* vke_descriptor.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511E92EED981200955D07 /* vke_descriptor.cpp */; };
+		CE3512212EED981200955D07 /* vke_pipeline_compute.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F02EED981200955D07 /* vke_pipeline_compute.cpp */; };
+		CE3512222EED981200955D07 /* vke_render_loop.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F32EED981200955D07 /* vke_render_loop.cpp */; };
+		CE3512232EED981200955D07 /* vke_device.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511EA2EED981200955D07 /* vke_device.cpp */; };
+		CE3512242EED981200955D07 /* vke_resource_buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511FC2EED981200955D07 /* vke_resource_buffer.cpp */; };
+		CE3512252EED981200955D07 /* vke_resource_image.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511FE2EED981200955D07 /* vke_resource_image.cpp */; };
+		CE3512262EED981200955D07 /* vke_renderer_compute.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511F72EED981200955D07 /* vke_renderer_compute.cpp */; };
+		CE3512272EED981200955D07 /* vke_memory.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511EE2EED981200955D07 /* vke_memory.cpp */; };
+		CE3512282EED981200955D07 /* vke_resource_cpu_buffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511FD2EED981200955D07 /* vke_resource_cpu_buffer.cpp */; };
+		CE3512292EED981200955D07 /* vke_sdl_window.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512042EED981200955D07 /* vke_sdl_window.cpp */; };
+		CE35122A2EED981200955D07 /* vke_image_view.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511EC2EED981200955D07 /* vke_image_view.cpp */; };
+		CE35122B2EED981200955D07 /* vke_resource_image_view.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3511FF2EED981200955D07 /* vke_resource_image_view.cpp */; };
+		CE35122C2EED981200955D07 /* vke_sampler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE3512012EED981200955D07 /* vke_sampler.cpp */; };
+		CE4DC0D32E316EB30009B712 /* test_comp.comp.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CE4DC0D22E316EB30009B712 /* test_comp.comp.glsl */; };
+		CE51A3CD2EF88C0C004F20F6 /* test_filter.comp.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CE51A3CC2EF88C0C004F20F6 /* test_filter.comp.glsl */; };
+		CE51A3D52EF88C51004F20F6 /* vketest_main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE51A3D22EF88C51004F20F6 /* vketest_main.cpp */; };
+		CE51A3D62EF88C51004F20F6 /* vke_framebuffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE51A3CF2EF88C51004F20F6 /* vke_framebuffer.cpp */; };
+		CE51A3D72EF88C51004F20F6 /* vketest_example.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE51A3D12EF88C51004F20F6 /* vketest_example.cpp */; };
+		CE51A3D82EF88C51004F20F6 /* vketest_minibench.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CE51A3D42EF88C51004F20F6 /* vketest_minibench.cpp */; };
+		CE51A3DA2EF8C1B8004F20F6 /* heavy_comp.comp.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CE51A3D92EF8C1B8004F20F6 /* heavy_comp.comp.glsl */; };
+		CE5B68582E3B3E9B00BA208D /* quaternion.inc.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CE5B68562E3B3E9B00BA208D /* quaternion.inc.glsl */; };
+		CE5B68592E3B3E9B00BA208D /* test_comp_img.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CE5B68572E3B3E9B00BA208D /* test_comp_img.glsl */; };
+		CE87DAA42E38E8130089B48A /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE87DAA32E38E8130089B48A /* CoreFoundation.framework */; };
+		CE87DAA62E38E8650089B48A /* IOSurface.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE87DAA52E38E8650089B48A /* IOSurface.framework */; };
+		CE87DAA82E38E8960089B48A /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE87DAA72E38E8960089B48A /* CoreGraphics.framework */; };
+		CE87DAAA2E38E9A90089B48A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE87DAA92E38E9A90089B48A /* Foundation.framework */; };
+		CE87DAAC2E38EA460089B48A /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE87DAAB2E38EA460089B48A /* QuartzCore.framework */; };
+		CE87DAAE2E38EA7B0089B48A /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE87DAAD2E38EA7B0089B48A /* UIKit.framework */; };
+		CEB5927E2F097A8E00429038 /* spot_triangulated.obj in Resources */ = {isa = PBXBuildFile; fileRef = CEB5927C2F097A8E00429038 /* spot_triangulated.obj */; };
+		CEB592822F097A8E00429038 /* spot_texture.png in Resources */ = {isa = PBXBuildFile; fileRef = CEB5927A2F097A8E00429038 /* spot_texture.png */; };
+		CEB685732E20E72300236EB5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CEB685712E20E72300236EB5 /* Main.storyboard */; };
+		CEB685A32E20EF8000236EB5 /* MoltenVK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CEB685A22E20EF8000236EB5 /* MoltenVK.xcframework */; };
+		CEB685A42E20EF8000236EB5 /* MoltenVK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CEB685A22E20EF8000236EB5 /* MoltenVK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CEB685A72E20EF9800236EB5 /* SDL3.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CEB685A62E20EF9800236EB5 /* SDL3.xcframework */; };
+		CEB685A82E20EF9800236EB5 /* SDL3.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CEB685A62E20EF9800236EB5 /* SDL3.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CEB685BB2E20F87200236EB5 /* cube.obj in Resources */ = {isa = PBXBuildFile; fileRef = CEB685AC2E20F87200236EB5 /* cube.obj */; };
+		CEB685BC2E20F87200236EB5 /* cube.mtl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685AB2E20F87200236EB5 /* cube.mtl */; };
+		CEB685BD2E20F87200236EB5 /* test_texture.frag.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B22E20F87200236EB5 /* test_texture.frag.glsl */; };
+		CEB685BE2E20F87200236EB5 /* test_tri.vert.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B52E20F87200236EB5 /* test_tri.vert.glsl */; };
+		CEB685BF2E20F87200236EB5 /* torus.obj in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B92E20F87200236EB5 /* torus.obj */; };
+		CEB685C02E20F87200236EB5 /* torus.mtl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B82E20F87200236EB5 /* torus.mtl */; };
+		CEB685C12E20F87200236EB5 /* test_tri2.vert.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B72E20F87200236EB5 /* test_tri2.vert.glsl */; };
+		CEB685C42E20F87200236EB5 /* test_filter.frag.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B02E20F87200236EB5 /* test_filter.frag.glsl */; };
+		CEB685C52E20F87200236EB5 /* test_tri2.frag.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B62E20F87200236EB5 /* test_tri2.frag.glsl */; };
+		CEB685C62E20F87200236EB5 /* color_bars_128x128.png in Resources */ = {isa = PBXBuildFile; fileRef = CEB685AA2E20F87200236EB5 /* color_bars_128x128.png */; };
+		CEB685C72E20F87200236EB5 /* test_filter.vert.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B12E20F87200236EB5 /* test_filter.vert.glsl */; };
+		CEB685C92E20F87200236EB5 /* test_tri.frag.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B42E20F87200236EB5 /* test_tri.frag.glsl */; };
+		CEB685CA2E20F87200236EB5 /* test_texture.vert.glsl in Resources */ = {isa = PBXBuildFile; fileRef = CEB685B32E20F87200236EB5 /* test_texture.vert.glsl */; };
+		CEC08DD92E95A68300E0CA2A /* vke_implementation.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CEC08DD72E95A68300E0CA2A /* vke_implementation.cpp */; };
+		CECD0BDC2E33EC1C001B5CF1 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CECD0BDB2E33EC1C001B5CF1 /* Metal.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CEB685A52E20EF8000236EB5 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				CEB685A42E20EF8000236EB5 /* MoltenVK.xcframework in Embed Frameworks */,
+				CEB685A82E20EF9800236EB5 /* SDL3.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CE2C456C2E3EA3D200C31F1E /* vke_renderer_dear_imgui.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_renderer_dear_imgui.hpp; sourceTree = "<group>"; };
+		CE2C456D2E3EA3D200C31F1E /* vke_resource_offset.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_resource_offset.hpp; sourceTree = "<group>"; };
+		CE2C456E2E3EA3D200C31F1E /* vke_sdl_event_loop.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_sdl_event_loop.hpp; sourceTree = "<group>"; };
+		CE2C456F2E3ECE9D00C31F1E /* ico_sphere.mtl */ = {isa = PBXFileReference; lastKnownFileType = text; path = ico_sphere.mtl; sourceTree = "<group>"; };
+		CE2C45702E3ECE9D00C31F1E /* ico_sphere.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = ico_sphere.obj; sourceTree = "<group>"; };
+		CE3411E12E32799B00750B73 /* vke_buffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_buffer.hpp; sourceTree = "<group>"; };
+		CE3411E22E32799B00750B73 /* vke_compat.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_compat.hpp; sourceTree = "<group>"; };
+		CE3411E32E32799B00750B73 /* vke_pipeline_compute.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_pipeline_compute.hpp; sourceTree = "<group>"; };
+		CE3411E42E32799B00750B73 /* vke_renderer_compute.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_renderer_compute.hpp; sourceTree = "<group>"; };
+		CE3411E52E32799B00750B73 /* vke_sdl_base.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_sdl_base.hpp; sourceTree = "<group>"; };
+		CE3411E62E32799B00750B73 /* vke_spirv_reflect.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_spirv_reflect.hpp; sourceTree = "<group>"; };
+		CE3511E42EED981200955D07 /* vke_allocator.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_allocator.cpp; sourceTree = "<group>"; };
+		CE3511E52EED981200955D07 /* vke_base.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_base.cpp; sourceTree = "<group>"; };
+		CE3511E62EED981200955D07 /* vke_buffer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_buffer.cpp; sourceTree = "<group>"; };
+		CE3511E72EED981200955D07 /* vke_command.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_command.cpp; sourceTree = "<group>"; };
+		CE3511E82EED981200955D07 /* vke_command_buffer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_command_buffer.cpp; sourceTree = "<group>"; };
+		CE3511E92EED981200955D07 /* vke_descriptor.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_descriptor.cpp; sourceTree = "<group>"; };
+		CE3511EA2EED981200955D07 /* vke_device.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_device.cpp; sourceTree = "<group>"; };
+		CE3511EB2EED981200955D07 /* vke_image.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_image.cpp; sourceTree = "<group>"; };
+		CE3511EC2EED981200955D07 /* vke_image_view.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_image_view.cpp; sourceTree = "<group>"; };
+		CE3511ED2EED981200955D07 /* vke_instance.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_instance.cpp; sourceTree = "<group>"; };
+		CE3511EE2EED981200955D07 /* vke_memory.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_memory.cpp; sourceTree = "<group>"; };
+		CE3511EF2EED981200955D07 /* vke_pipeline.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_pipeline.cpp; sourceTree = "<group>"; };
+		CE3511F02EED981200955D07 /* vke_pipeline_compute.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_pipeline_compute.cpp; sourceTree = "<group>"; };
+		CE3511F12EED981200955D07 /* vke_pipeline_graphics.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_pipeline_graphics.cpp; sourceTree = "<group>"; };
+		CE3511F22EED981200955D07 /* vke_query_pool.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_query_pool.cpp; sourceTree = "<group>"; };
+		CE3511F32EED981200955D07 /* vke_render_loop.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_render_loop.cpp; sourceTree = "<group>"; };
+		CE3511F42EED981200955D07 /* vke_render_pass.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_render_pass.hpp; sourceTree = "<group>"; };
+		CE3511F52EED981200955D07 /* vke_render_pass.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_render_pass.cpp; sourceTree = "<group>"; };
+		CE3511F62EED981200955D07 /* vke_renderer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_renderer.cpp; sourceTree = "<group>"; };
+		CE3511F72EED981200955D07 /* vke_renderer_compute.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_renderer_compute.cpp; sourceTree = "<group>"; };
+		CE3511F82EED981200955D07 /* vke_renderer_dear_imgui.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_renderer_dear_imgui.cpp; sourceTree = "<group>"; };
+		CE3511F92EED981200955D07 /* vke_renderer_graphics.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_renderer_graphics.cpp; sourceTree = "<group>"; };
+		CE3511FA2EED981200955D07 /* vke_rendering_info.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_rendering_info.cpp; sourceTree = "<group>"; };
+		CE3511FB2EED981200955D07 /* vke_resource.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_resource.cpp; sourceTree = "<group>"; };
+		CE3511FC2EED981200955D07 /* vke_resource_buffer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_resource_buffer.cpp; sourceTree = "<group>"; };
+		CE3511FD2EED981200955D07 /* vke_resource_cpu_buffer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_resource_cpu_buffer.cpp; sourceTree = "<group>"; };
+		CE3511FE2EED981200955D07 /* vke_resource_image.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_resource_image.cpp; sourceTree = "<group>"; };
+		CE3511FF2EED981200955D07 /* vke_resource_image_view.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_resource_image_view.cpp; sourceTree = "<group>"; };
+		CE3512002EED981200955D07 /* vke_resource_offset.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_resource_offset.cpp; sourceTree = "<group>"; };
+		CE3512012EED981200955D07 /* vke_sampler.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_sampler.cpp; sourceTree = "<group>"; };
+		CE3512022EED981200955D07 /* vke_sdl_base.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_sdl_base.cpp; sourceTree = "<group>"; };
+		CE3512032EED981200955D07 /* vke_sdl_event_loop.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_sdl_event_loop.cpp; sourceTree = "<group>"; };
+		CE3512042EED981200955D07 /* vke_sdl_window.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_sdl_window.cpp; sourceTree = "<group>"; };
+		CE3512052EED981200955D07 /* vke_semaphore.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_semaphore.cpp; sourceTree = "<group>"; };
+		CE3512062EED981200955D07 /* vke_spirv_reflect.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_spirv_reflect.cpp; sourceTree = "<group>"; };
+		CE3512072EED981200955D07 /* vke_stb_image.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_stb_image.cpp; sourceTree = "<group>"; };
+		CE3512082EED981200955D07 /* vke_swapchain.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_swapchain.cpp; sourceTree = "<group>"; };
+		CE4DC0D22E316EB30009B712 /* test_comp.comp.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_comp.comp.glsl; sourceTree = "<group>"; };
+		CE51A3CC2EF88C0C004F20F6 /* test_filter.comp.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_filter.comp.glsl; sourceTree = "<group>"; };
+		CE51A3CE2EF88C51004F20F6 /* vke_framebuffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_framebuffer.hpp; sourceTree = "<group>"; };
+		CE51A3CF2EF88C51004F20F6 /* vke_framebuffer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_framebuffer.cpp; sourceTree = "<group>"; };
+		CE51A3D02EF88C51004F20F6 /* vketest_example.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vketest_example.hpp; sourceTree = "<group>"; };
+		CE51A3D12EF88C51004F20F6 /* vketest_example.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vketest_example.cpp; sourceTree = "<group>"; };
+		CE51A3D22EF88C51004F20F6 /* vketest_main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vketest_main.cpp; sourceTree = "<group>"; };
+		CE51A3D32EF88C51004F20F6 /* vketest_minibench.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vketest_minibench.hpp; sourceTree = "<group>"; };
+		CE51A3D42EF88C51004F20F6 /* vketest_minibench.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vketest_minibench.cpp; sourceTree = "<group>"; };
+		CE51A3D92EF8C1B8004F20F6 /* heavy_comp.comp.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = heavy_comp.comp.glsl; sourceTree = "<group>"; };
+		CE5B68562E3B3E9B00BA208D /* quaternion.inc.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = quaternion.inc.glsl; sourceTree = "<group>"; };
+		CE5B68572E3B3E9B00BA208D /* test_comp_img.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_comp_img.glsl; sourceTree = "<group>"; };
+		CE87DAA32E38E8130089B48A /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		CE87DAA52E38E8650089B48A /* IOSurface.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOSurface.framework; path = System/Library/Frameworks/IOSurface.framework; sourceTree = SDKROOT; };
+		CE87DAA72E38E8960089B48A /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		CE87DAA92E38E9A90089B48A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		CE87DAAB2E38EA460089B48A /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		CE87DAAD2E38EA7B0089B48A /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		CEB5927A2F097A8E00429038 /* spot_texture.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = spot_texture.png; sourceTree = "<group>"; };
+		CEB5927C2F097A8E00429038 /* spot_triangulated.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = spot_triangulated.obj; sourceTree = "<group>"; };
+		CEB685622E20E72300236EB5 /* vulkantest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = vulkantest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEB685722E20E72300236EB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		CEB685812E20ED5600236EB5 /* vke_allocator.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_allocator.hpp; sourceTree = "<group>"; };
+		CEB685822E20ED5600236EB5 /* vke_base.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_base.hpp; sourceTree = "<group>"; };
+		CEB685832E20ED5600236EB5 /* vke_command.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_command.hpp; sourceTree = "<group>"; };
+		CEB685842E20ED5600236EB5 /* vke_command_buffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_command_buffer.hpp; sourceTree = "<group>"; };
+		CEB685852E20ED5600236EB5 /* vke_descriptor.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_descriptor.hpp; sourceTree = "<group>"; };
+		CEB685862E20ED5600236EB5 /* vke_device.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_device.hpp; sourceTree = "<group>"; };
+		CEB685872E20ED5600236EB5 /* vke_format.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_format.hpp; sourceTree = "<group>"; };
+		CEB685882E20ED5600236EB5 /* vke_pipeline_graphics.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_pipeline_graphics.hpp; sourceTree = "<group>"; };
+		CEB685892E20ED5600236EB5 /* vke_image.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_image.hpp; sourceTree = "<group>"; };
+		CEB6858A2E20ED5600236EB5 /* vke_image_view.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_image_view.hpp; sourceTree = "<group>"; };
+		CEB6858B2E20ED5600236EB5 /* vke_instance.hpp */ = {isa = PBXFileReference; indentWidth = 2; lastKnownFileType = sourcecode.cpp.h; path = vke_instance.hpp; sourceTree = "<group>"; tabWidth = 2; };
+		CEB6858C2E20ED5600236EB5 /* vke_memory.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_memory.hpp; sourceTree = "<group>"; };
+		CEB6858D2E20ED5600236EB5 /* vke_pipeline.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_pipeline.hpp; sourceTree = "<group>"; };
+		CEB6858E2E20ED5600236EB5 /* vke_render_loop.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_render_loop.hpp; sourceTree = "<group>"; };
+		CEB6858F2E20ED5600236EB5 /* vke_renderer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_renderer.hpp; sourceTree = "<group>"; };
+		CEB685902E20ED5600236EB5 /* vke_renderer_graphics.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_renderer_graphics.hpp; sourceTree = "<group>"; };
+		CEB685912E20ED5600236EB5 /* vke_rendering_info.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_rendering_info.hpp; sourceTree = "<group>"; };
+		CEB685922E20ED5600236EB5 /* vke_resource.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_resource.hpp; sourceTree = "<group>"; };
+		CEB685932E20ED5600236EB5 /* vke_resource_buffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_resource_buffer.hpp; sourceTree = "<group>"; };
+		CEB685942E20ED5600236EB5 /* vke_resource_cpu_buffer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_resource_cpu_buffer.hpp; sourceTree = "<group>"; };
+		CEB685952E20ED5600236EB5 /* vke_resource_image.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_resource_image.hpp; sourceTree = "<group>"; };
+		CEB685962E20ED5600236EB5 /* vke_resource_image_view.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_resource_image_view.hpp; sourceTree = "<group>"; };
+		CEB685972E20ED5600236EB5 /* vke_sampler.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_sampler.hpp; sourceTree = "<group>"; };
+		CEB685992E20ED5600236EB5 /* vke_sdl_window.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_sdl_window.hpp; sourceTree = "<group>"; };
+		CEB6859A2E20ED5600236EB5 /* vke_semaphore.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_semaphore.hpp; sourceTree = "<group>"; };
+		CEB6859B2E20ED5600236EB5 /* vke_stb_image.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_stb_image.hpp; sourceTree = "<group>"; };
+		CEB6859C2E20ED5600236EB5 /* vke_surface.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_surface.hpp; sourceTree = "<group>"; };
+		CEB6859D2E20ED5600236EB5 /* vke_swapchain.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_swapchain.hpp; sourceTree = "<group>"; };
+		CEB685A22E20EF8000236EB5 /* MoltenVK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = MoltenVK.xcframework; path = ./MoltenVK.xcframework; sourceTree = SOURCE_ROOT; };
+		CEB685A62E20EF9800236EB5 /* SDL3.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SDL3.xcframework; path = ./SDL3.xcframework; sourceTree = SOURCE_ROOT; };
+		CEB685AA2E20F87200236EB5 /* color_bars_128x128.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = color_bars_128x128.png; sourceTree = "<group>"; };
+		CEB685AB2E20F87200236EB5 /* cube.mtl */ = {isa = PBXFileReference; lastKnownFileType = text; path = cube.mtl; sourceTree = "<group>"; };
+		CEB685AC2E20F87200236EB5 /* cube.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = cube.obj; sourceTree = "<group>"; };
+		CEB685B02E20F87200236EB5 /* test_filter.frag.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_filter.frag.glsl; sourceTree = "<group>"; };
+		CEB685B12E20F87200236EB5 /* test_filter.vert.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_filter.vert.glsl; sourceTree = "<group>"; };
+		CEB685B22E20F87200236EB5 /* test_texture.frag.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_texture.frag.glsl; sourceTree = "<group>"; };
+		CEB685B32E20F87200236EB5 /* test_texture.vert.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_texture.vert.glsl; sourceTree = "<group>"; };
+		CEB685B42E20F87200236EB5 /* test_tri.frag.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_tri.frag.glsl; sourceTree = "<group>"; };
+		CEB685B52E20F87200236EB5 /* test_tri.vert.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_tri.vert.glsl; sourceTree = "<group>"; };
+		CEB685B62E20F87200236EB5 /* test_tri2.frag.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_tri2.frag.glsl; sourceTree = "<group>"; };
+		CEB685B72E20F87200236EB5 /* test_tri2.vert.glsl */ = {isa = PBXFileReference; lastKnownFileType = text; path = test_tri2.vert.glsl; sourceTree = "<group>"; };
+		CEB685B82E20F87200236EB5 /* torus.mtl */ = {isa = PBXFileReference; lastKnownFileType = text; path = torus.mtl; sourceTree = "<group>"; };
+		CEB685B92E20F87200236EB5 /* torus.obj */ = {isa = PBXFileReference; lastKnownFileType = text; path = torus.obj; sourceTree = "<group>"; };
+		CEC08DD72E95A68300E0CA2A /* vke_implementation.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = vke_implementation.cpp; sourceTree = "<group>"; };
+		CEC08DD82E95A68300E0CA2A /* vke_query_pool.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = vke_query_pool.hpp; sourceTree = "<group>"; };
+		CECD0BDB2E33EC1C001B5CF1 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CEB6855F2E20E72300236EB5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE87DAAC2E38EA460089B48A /* QuartzCore.framework in Frameworks */,
+				CE87DAAE2E38EA7B0089B48A /* UIKit.framework in Frameworks */,
+				CE87DAA82E38E8960089B48A /* CoreGraphics.framework in Frameworks */,
+				CE87DAA42E38E8130089B48A /* CoreFoundation.framework in Frameworks */,
+				CE87DAA62E38E8650089B48A /* IOSurface.framework in Frameworks */,
+				CEB685A32E20EF8000236EB5 /* MoltenVK.xcframework in Frameworks */,
+				CECD0BDC2E33EC1C001B5CF1 /* Metal.framework in Frameworks */,
+				CE87DAAA2E38E9A90089B48A /* Foundation.framework in Frameworks */,
+				CEB685A72E20EF9800236EB5 /* SDL3.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CEB5927D2F097A8E00429038 /* spot */ = {
+			isa = PBXGroup;
+			children = (
+				CEB5927A2F097A8E00429038 /* spot_texture.png */,
+				CEB5927C2F097A8E00429038 /* spot_triangulated.obj */,
+			);
+			path = spot;
+			sourceTree = "<group>";
+		};
+		CEB685592E20E72300236EB5 = {
+			isa = PBXGroup;
+			children = (
+				CEB685BA2E20F87200236EB5 /* assets */,
+				CEB6859F2E20ED5600236EB5 /* vkecpp */,
+				CEB685712E20E72300236EB5 /* Main.storyboard */,
+				CEB685A12E20EF8000236EB5 /* Frameworks */,
+				CEB685632E20E72300236EB5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CEB685632E20E72300236EB5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CEB685622E20E72300236EB5 /* vulkantest.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CEB6859F2E20ED5600236EB5 /* vkecpp */ = {
+			isa = PBXGroup;
+			children = (
+				CE51A3CE2EF88C51004F20F6 /* vke_framebuffer.hpp */,
+				CE51A3CF2EF88C51004F20F6 /* vke_framebuffer.cpp */,
+				CE51A3D02EF88C51004F20F6 /* vketest_example.hpp */,
+				CE51A3D12EF88C51004F20F6 /* vketest_example.cpp */,
+				CE51A3D22EF88C51004F20F6 /* vketest_main.cpp */,
+				CE51A3D32EF88C51004F20F6 /* vketest_minibench.hpp */,
+				CE51A3D42EF88C51004F20F6 /* vketest_minibench.cpp */,
+				CE3511E42EED981200955D07 /* vke_allocator.cpp */,
+				CE3511E52EED981200955D07 /* vke_base.cpp */,
+				CE3511E62EED981200955D07 /* vke_buffer.cpp */,
+				CE3511E72EED981200955D07 /* vke_command.cpp */,
+				CE3511E82EED981200955D07 /* vke_command_buffer.cpp */,
+				CE3511E92EED981200955D07 /* vke_descriptor.cpp */,
+				CE3511EA2EED981200955D07 /* vke_device.cpp */,
+				CE3511EB2EED981200955D07 /* vke_image.cpp */,
+				CE3511EC2EED981200955D07 /* vke_image_view.cpp */,
+				CE3511ED2EED981200955D07 /* vke_instance.cpp */,
+				CE3511EE2EED981200955D07 /* vke_memory.cpp */,
+				CE3511EF2EED981200955D07 /* vke_pipeline.cpp */,
+				CE3511F02EED981200955D07 /* vke_pipeline_compute.cpp */,
+				CE3511F12EED981200955D07 /* vke_pipeline_graphics.cpp */,
+				CE3511F22EED981200955D07 /* vke_query_pool.cpp */,
+				CE3511F32EED981200955D07 /* vke_render_loop.cpp */,
+				CE3511F42EED981200955D07 /* vke_render_pass.hpp */,
+				CE3511F52EED981200955D07 /* vke_render_pass.cpp */,
+				CE3511F62EED981200955D07 /* vke_renderer.cpp */,
+				CE3511F72EED981200955D07 /* vke_renderer_compute.cpp */,
+				CE3511F82EED981200955D07 /* vke_renderer_dear_imgui.cpp */,
+				CE3511F92EED981200955D07 /* vke_renderer_graphics.cpp */,
+				CE3511FA2EED981200955D07 /* vke_rendering_info.cpp */,
+				CE3511FB2EED981200955D07 /* vke_resource.cpp */,
+				CE3511FC2EED981200955D07 /* vke_resource_buffer.cpp */,
+				CE3511FD2EED981200955D07 /* vke_resource_cpu_buffer.cpp */,
+				CE3511FE2EED981200955D07 /* vke_resource_image.cpp */,
+				CE3511FF2EED981200955D07 /* vke_resource_image_view.cpp */,
+				CE3512002EED981200955D07 /* vke_resource_offset.cpp */,
+				CE3512012EED981200955D07 /* vke_sampler.cpp */,
+				CE3512022EED981200955D07 /* vke_sdl_base.cpp */,
+				CE3512032EED981200955D07 /* vke_sdl_event_loop.cpp */,
+				CE3512042EED981200955D07 /* vke_sdl_window.cpp */,
+				CE3512052EED981200955D07 /* vke_semaphore.cpp */,
+				CE3512062EED981200955D07 /* vke_spirv_reflect.cpp */,
+				CE3512072EED981200955D07 /* vke_stb_image.cpp */,
+				CE3512082EED981200955D07 /* vke_swapchain.cpp */,
+				CEC08DD72E95A68300E0CA2A /* vke_implementation.cpp */,
+				CEC08DD82E95A68300E0CA2A /* vke_query_pool.hpp */,
+				CE2C456C2E3EA3D200C31F1E /* vke_renderer_dear_imgui.hpp */,
+				CE2C456D2E3EA3D200C31F1E /* vke_resource_offset.hpp */,
+				CE2C456E2E3EA3D200C31F1E /* vke_sdl_event_loop.hpp */,
+				CE3411E12E32799B00750B73 /* vke_buffer.hpp */,
+				CE3411E22E32799B00750B73 /* vke_compat.hpp */,
+				CE3411E32E32799B00750B73 /* vke_pipeline_compute.hpp */,
+				CE3411E42E32799B00750B73 /* vke_renderer_compute.hpp */,
+				CE3411E52E32799B00750B73 /* vke_sdl_base.hpp */,
+				CE3411E62E32799B00750B73 /* vke_spirv_reflect.hpp */,
+				CEB685812E20ED5600236EB5 /* vke_allocator.hpp */,
+				CEB685822E20ED5600236EB5 /* vke_base.hpp */,
+				CEB685832E20ED5600236EB5 /* vke_command.hpp */,
+				CEB685842E20ED5600236EB5 /* vke_command_buffer.hpp */,
+				CEB685852E20ED5600236EB5 /* vke_descriptor.hpp */,
+				CEB685862E20ED5600236EB5 /* vke_device.hpp */,
+				CEB685872E20ED5600236EB5 /* vke_format.hpp */,
+				CEB685882E20ED5600236EB5 /* vke_pipeline_graphics.hpp */,
+				CEB685892E20ED5600236EB5 /* vke_image.hpp */,
+				CEB6858A2E20ED5600236EB5 /* vke_image_view.hpp */,
+				CEB6858B2E20ED5600236EB5 /* vke_instance.hpp */,
+				CEB6858C2E20ED5600236EB5 /* vke_memory.hpp */,
+				CEB6858D2E20ED5600236EB5 /* vke_pipeline.hpp */,
+				CEB6858E2E20ED5600236EB5 /* vke_render_loop.hpp */,
+				CEB6858F2E20ED5600236EB5 /* vke_renderer.hpp */,
+				CEB685902E20ED5600236EB5 /* vke_renderer_graphics.hpp */,
+				CEB685912E20ED5600236EB5 /* vke_rendering_info.hpp */,
+				CEB685922E20ED5600236EB5 /* vke_resource.hpp */,
+				CEB685932E20ED5600236EB5 /* vke_resource_buffer.hpp */,
+				CEB685942E20ED5600236EB5 /* vke_resource_cpu_buffer.hpp */,
+				CEB685952E20ED5600236EB5 /* vke_resource_image.hpp */,
+				CEB685962E20ED5600236EB5 /* vke_resource_image_view.hpp */,
+				CEB685972E20ED5600236EB5 /* vke_sampler.hpp */,
+				CEB685992E20ED5600236EB5 /* vke_sdl_window.hpp */,
+				CEB6859A2E20ED5600236EB5 /* vke_semaphore.hpp */,
+				CEB6859B2E20ED5600236EB5 /* vke_stb_image.hpp */,
+				CEB6859C2E20ED5600236EB5 /* vke_surface.hpp */,
+				CEB6859D2E20ED5600236EB5 /* vke_swapchain.hpp */,
+			);
+			name = vkecpp;
+			path = ../vkecpp;
+			sourceTree = SOURCE_ROOT;
+		};
+		CEB685A12E20EF8000236EB5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CE87DAAD2E38EA7B0089B48A /* UIKit.framework */,
+				CE87DAAB2E38EA460089B48A /* QuartzCore.framework */,
+				CE87DAA92E38E9A90089B48A /* Foundation.framework */,
+				CE87DAA72E38E8960089B48A /* CoreGraphics.framework */,
+				CE87DAA52E38E8650089B48A /* IOSurface.framework */,
+				CE87DAA32E38E8130089B48A /* CoreFoundation.framework */,
+				CECD0BDB2E33EC1C001B5CF1 /* Metal.framework */,
+				CEB685A62E20EF9800236EB5 /* SDL3.xcframework */,
+				CEB685A22E20EF8000236EB5 /* MoltenVK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CEB685BA2E20F87200236EB5 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				CEB5927D2F097A8E00429038 /* spot */,
+				CE51A3D92EF8C1B8004F20F6 /* heavy_comp.comp.glsl */,
+				CE51A3CC2EF88C0C004F20F6 /* test_filter.comp.glsl */,
+				CE2C456F2E3ECE9D00C31F1E /* ico_sphere.mtl */,
+				CE2C45702E3ECE9D00C31F1E /* ico_sphere.obj */,
+				CE5B68562E3B3E9B00BA208D /* quaternion.inc.glsl */,
+				CE5B68572E3B3E9B00BA208D /* test_comp_img.glsl */,
+				CE4DC0D22E316EB30009B712 /* test_comp.comp.glsl */,
+				CEB685AA2E20F87200236EB5 /* color_bars_128x128.png */,
+				CEB685AB2E20F87200236EB5 /* cube.mtl */,
+				CEB685AC2E20F87200236EB5 /* cube.obj */,
+				CEB685B02E20F87200236EB5 /* test_filter.frag.glsl */,
+				CEB685B12E20F87200236EB5 /* test_filter.vert.glsl */,
+				CEB685B22E20F87200236EB5 /* test_texture.frag.glsl */,
+				CEB685B32E20F87200236EB5 /* test_texture.vert.glsl */,
+				CEB685B42E20F87200236EB5 /* test_tri.frag.glsl */,
+				CEB685B52E20F87200236EB5 /* test_tri.vert.glsl */,
+				CEB685B62E20F87200236EB5 /* test_tri2.frag.glsl */,
+				CEB685B72E20F87200236EB5 /* test_tri2.vert.glsl */,
+				CEB685B82E20F87200236EB5 /* torus.mtl */,
+				CEB685B92E20F87200236EB5 /* torus.obj */,
+			);
+			name = assets;
+			path = ../assets;
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CEB685612E20E72300236EB5 /* vulkantest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEB6857D2E20E72500236EB5 /* Build configuration list for PBXNativeTarget "vulkantest" */;
+			buildPhases = (
+				CEB6855E2E20E72300236EB5 /* Sources */,
+				CEB6855F2E20E72300236EB5 /* Frameworks */,
+				CEB685602E20E72300236EB5 /* Resources */,
+				CEB685A52E20EF8000236EB5 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = vulkantest;
+			packageProductDependencies = (
+			);
+			productName = vulkantest;
+			productReference = CEB685622E20E72300236EB5 /* vulkantest.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CEB6855A2E20E72300236EB5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					CEB685612E20E72300236EB5 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = CEB6855D2E20E72300236EB5 /* Build configuration list for PBXProject "vulkantest" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CEB685592E20E72300236EB5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CEB685632E20E72300236EB5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CEB685612E20E72300236EB5 /* vulkantest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CEB685602E20E72300236EB5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEB685BB2E20F87200236EB5 /* cube.obj in Resources */,
+				CEB685BC2E20F87200236EB5 /* cube.mtl in Resources */,
+				CE4DC0D32E316EB30009B712 /* test_comp.comp.glsl in Resources */,
+				CEB685BD2E20F87200236EB5 /* test_texture.frag.glsl in Resources */,
+				CE2C45712E3ECE9D00C31F1E /* ico_sphere.mtl in Resources */,
+				CE2C45722E3ECE9D00C31F1E /* ico_sphere.obj in Resources */,
+				CEB685BE2E20F87200236EB5 /* test_tri.vert.glsl in Resources */,
+				CEB685BF2E20F87200236EB5 /* torus.obj in Resources */,
+				CE5B68582E3B3E9B00BA208D /* quaternion.inc.glsl in Resources */,
+				CE5B68592E3B3E9B00BA208D /* test_comp_img.glsl in Resources */,
+				CEB685C02E20F87200236EB5 /* torus.mtl in Resources */,
+				CE51A3DA2EF8C1B8004F20F6 /* heavy_comp.comp.glsl in Resources */,
+				CEB685C12E20F87200236EB5 /* test_tri2.vert.glsl in Resources */,
+				CEB685C42E20F87200236EB5 /* test_filter.frag.glsl in Resources */,
+				CEB685C52E20F87200236EB5 /* test_tri2.frag.glsl in Resources */,
+				CE51A3CD2EF88C0C004F20F6 /* test_filter.comp.glsl in Resources */,
+				CEB685C62E20F87200236EB5 /* color_bars_128x128.png in Resources */,
+				CEB685C72E20F87200236EB5 /* test_filter.vert.glsl in Resources */,
+				CEB685C92E20F87200236EB5 /* test_tri.frag.glsl in Resources */,
+				CEB5927E2F097A8E00429038 /* spot_triangulated.obj in Resources */,
+				CEB592822F097A8E00429038 /* spot_texture.png in Resources */,
+				CEB685CA2E20F87200236EB5 /* test_texture.vert.glsl in Resources */,
+				CEB685732E20E72300236EB5 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CEB6855E2E20E72300236EB5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE3512092EED981200955D07 /* vke_allocator.cpp in Sources */,
+				CE35120A2EED981200955D07 /* vke_resource.cpp in Sources */,
+				CE35120B2EED981200955D07 /* vke_rendering_info.cpp in Sources */,
+				CE35120C2EED981200955D07 /* vke_pipeline_graphics.cpp in Sources */,
+				CE35120D2EED981200955D07 /* vke_query_pool.cpp in Sources */,
+				CE35120E2EED981200955D07 /* vke_renderer.cpp in Sources */,
+				CE35120F2EED981200955D07 /* vke_renderer_graphics.cpp in Sources */,
+				CE3512102EED981200955D07 /* vke_semaphore.cpp in Sources */,
+				CE3512112EED981200955D07 /* vke_renderer_dear_imgui.cpp in Sources */,
+				CE3512122EED981200955D07 /* vke_base.cpp in Sources */,
+				CE3512132EED981200955D07 /* vke_image.cpp in Sources */,
+				CE3512142EED981200955D07 /* vke_sdl_base.cpp in Sources */,
+				CE3512152EED981200955D07 /* vke_sdl_event_loop.cpp in Sources */,
+				CE3512162EED981200955D07 /* vke_spirv_reflect.cpp in Sources */,
+				CE3512172EED981200955D07 /* vke_stb_image.cpp in Sources */,
+				CE3512182EED981200955D07 /* vke_swapchain.cpp in Sources */,
+				CE3512192EED981200955D07 /* vke_render_pass.cpp in Sources */,
+				CE35121A2EED981200955D07 /* vke_pipeline.cpp in Sources */,
+				CE35121B2EED981200955D07 /* vke_command.cpp in Sources */,
+				CE35121C2EED981200955D07 /* vke_resource_offset.cpp in Sources */,
+				CE35121D2EED981200955D07 /* vke_instance.cpp in Sources */,
+				CE35121E2EED981200955D07 /* vke_buffer.cpp in Sources */,
+				CE35121F2EED981200955D07 /* vke_command_buffer.cpp in Sources */,
+				CE3512202EED981200955D07 /* vke_descriptor.cpp in Sources */,
+				CE3512212EED981200955D07 /* vke_pipeline_compute.cpp in Sources */,
+				CE3512222EED981200955D07 /* vke_render_loop.cpp in Sources */,
+				CE3512232EED981200955D07 /* vke_device.cpp in Sources */,
+				CE3512242EED981200955D07 /* vke_resource_buffer.cpp in Sources */,
+				CE3512252EED981200955D07 /* vke_resource_image.cpp in Sources */,
+				CE3512262EED981200955D07 /* vke_renderer_compute.cpp in Sources */,
+				CE3512272EED981200955D07 /* vke_memory.cpp in Sources */,
+				CE3512282EED981200955D07 /* vke_resource_cpu_buffer.cpp in Sources */,
+				CE3512292EED981200955D07 /* vke_sdl_window.cpp in Sources */,
+				CE35122A2EED981200955D07 /* vke_image_view.cpp in Sources */,
+				CE35122B2EED981200955D07 /* vke_resource_image_view.cpp in Sources */,
+				CE35122C2EED981200955D07 /* vke_sampler.cpp in Sources */,
+				CE51A3D52EF88C51004F20F6 /* vketest_main.cpp in Sources */,
+				CE51A3D62EF88C51004F20F6 /* vke_framebuffer.cpp in Sources */,
+				CE51A3D72EF88C51004F20F6 /* vketest_example.cpp in Sources */,
+				CE51A3D82EF88C51004F20F6 /* vketest_minibench.cpp in Sources */,
+				CEC08DD92E95A68300E0CA2A /* vke_implementation.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		CEB685712E20E72300236EB5 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CEB685722E20E72300236EB5 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		CEB6857B2E20E72500236EB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = DSYFK86DKB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		CEB6857C2E20E72500236EB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DSYFK86DKB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CEB6857E2E20E72500236EB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = DSYFK86DKB;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					../,
+					../thirdparty/tinyobjloader,
+					../thirdparty/stb,
+					../thirdparty/imgui,
+					./vulkansdk/include,
+					"./SPIRV-Reflect",
+				);
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = metal;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = ./vulkansdk/lib;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-lshaderc_combined";
+				PRODUCT_BUNDLE_IDENTIFIER = com.gentype.vulkantest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_STYLE = "non-global";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CEB6857F2E20E72500236EB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = DSYFK86DKB;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					../,
+					../thirdparty/tinyobjloader,
+					../thirdparty/stb,
+					../thirdparty/imgui,
+					./vulkansdk/include,
+					"./SPIRV-Reflect",
+				);
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = metal;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = ./vulkansdk/lib;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-lshaderc_combined";
+				PRODUCT_BUNDLE_IDENTIFIER = com.gentype.vulkantest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_STYLE = "non-global";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CEB6855D2E20E72300236EB5 /* Build configuration list for PBXProject "vulkantest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB6857B2E20E72500236EB5 /* Debug */,
+				CEB6857C2E20E72500236EB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEB6857D2E20E72500236EB5 /* Build configuration list for PBXNativeTarget "vulkantest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB6857E2E20E72500236EB5 /* Debug */,
+				CEB6857F2E20E72500236EB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CEB6855A2E20E72300236EB5 /* Project object */;
+}

@@ -1,0 +1,80 @@
+
+-----------------------------------------------------------
+Linux、macOS向けビルド:
+  - ubuntuでは./prerequisites-ubuntu.shを実行
+  - VulkanSDKをインストールしsetup-env.shをsourceする
+  - SDL3をソースからビルドし/usr/localへインストール
+    cd ~/build
+    git clone https://github.com/libsdl-org/SDL.git SDL3
+    cd SDL3
+    mkdir build && cd build
+    cmake .. -DCMAKE_INSTALL_PREFIX=/usr/local
+    make
+    sudo make install
+    (これでpkgconfig sdl3 --cflags --libsが使えるようになる)
+  - SPIRV-Reflectのソースを取得して~/build/SPIRV-Reflectに置く
+  - ./unix/build_unix.sh でビルド・実行
+
+Windows向けビルド:
+  - VulkanSDKをインストール
+    VS2019でビルドするためには1.4.328.1までのバージョンを入れる。
+    C:/VulkanSDKの下にインストールされる。
+  - SDL3をビルド
+    - C:/build/SDL3に置く
+    - C:/build/SDL3/VisualC/SDL.slnをVS2019でビルド
+      x64 DebugとRelease SDL3プロジェクトだけビルド
+  - SPIRV-ReflectソースをC:/build/SPIRV-Reflectに置く
+  - vulkantest.slnを開いてビルド・実行
+  - 又はCygwinで./windows/build_windows.sh でビルド・実行
+  - 又はWSL上Ubuntuで./unix/build_mingw.sh でビルドできる。
+    この場合新しいVulkanSDKでもビルドできる。
+
+Android向けビルド:
+  - AndroidStudioをインストール
+  - SDL3のソースを取得して~/build/SDL3に置く
+  - SPIRV-Reflectのソースを取得して~/build/SPIRV-Reflectに置く
+  - shadercをビルド
+    - cd ~/build/
+    - git clone https://github.com/google/shaderc.git
+    - cd shaderc
+      ./utils/git-sync-deps
+      mkdir build-android && cd build-android
+      cmake .. \
+        -DCMAKE_TOOLCHAIN_FILE=$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake \
+        -DANDROID_ABI=arm64-v8a \
+        -DANDROID_PLATFORM=android-24 \
+        -DSHADERC_SKIP_TESTS=ON \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=../install-android
+      cmake --build .
+      make install
+  - android/app/src/mainの下のsymlinkを確認
+      assets
+      cpp/SDL3
+      cpp/vkecpp
+      cpp/thirdparty
+  - (option)validation layerのコンパイル済みバイナリをコピーして配置
+    - https://github.com/KhronosGroup/Vulkan-ValidationLayers/releases
+    - android/app/src/main/jniLibs/arm64-v8a/libVkLayer_khronos_validation.so
+  - android/をAndroidStudioで開いてビルド・実行
+    - (option)プロジェクト読み込み時にプリコンパイルヘッダでエラーが出るので、
+      SDL3のCMakeLists.txtの
+        target_precompile_header(...)
+      をすべてコメントアウト
+
+iOS向けビルド:
+  - VulkanSDKのmacOS/iOS版、SPIRV-Reflectのソースを取得。
+  - (option)MoltenVKを別途取得
+  - xcode/vulkansdk が VulkanSDK/1.4.313.1/iOS を指すようにlinkを張る
+    (vulkan/vulkan.hとshadercなどのライブラリを参照する)
+  - xcode/MoltenVK.xcframework が MoltenVK.xcframeworkを指すようにlinkを張る
+    (VulkanSDKとは別バージョンのMoltenVKでもよいと思われる)
+  - xcode/SDL3.xcframework が SDL3.xcframeworkを指すようにlinkを張る
+  - xcode/SPIRV-ReflectがSPIRV-Reflectのソースを指すようにlinkを張る
+  - xcode/vulkantest.xcodeprojを開いてビルド・実行
+  - 注意: Build Settings > Deployment > Strip Style を Non-Global Symbolsに
+    しないといけない。さもないとdlsym()でVulkan関連関数を取得するのに失敗
+    する。デプロイしたときだけ起きるので注意。
+  - Debug > Capture GPU Workloadを使えるようにするには、明示的に
+    Metal.frameworkを追加する。
+

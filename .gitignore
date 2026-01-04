@@ -1,0 +1,8 @@
+imgui.ini
+.vscode/settings.json
+windows/x64/
+.DS_Store
+**/xcuserdata/
+**/xcshareddata/
+__pycache__
+tmp/

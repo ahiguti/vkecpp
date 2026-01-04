@@ -1,0 +1,16 @@
+#version 460
+
+layout (location = 0) in vec2 vary_coord;
+
+layout (location = 0) out vec4 frag_color;
+
+layout (set = 0, binding = 0) uniform sampler2D tex_sampler;
+
+void main()
+{
+  frag_color = texture(tex_sampler, vary_coord);
+  if (frag_color.r < frag_color.g) {
+    discard;
+  }
+}
+
